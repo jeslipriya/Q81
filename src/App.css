@@ -1,0 +1,158 @@
+:root {
+  --orange: #ff9933; /* Saffron touch */
+  --green: #138808;  /* India Green */
+  --navy: #000080;   /* Ashoka Navy */
+  --bg: #f4f7f6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 4px solid var(--orange);
+  margin-bottom: 30px;
+  background: white;
+  border-radius: 8px;
+}
+
+.layout {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-container {
+  flex: 1;
+  min-width: 320px;
+  max-width: 400px;
+}
+
+.records-container {
+  flex: 2;
+  min-width: 350px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.flex-row {
+  display: flex;
+  gap: 15px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--navy);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.alert {
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.error { background: #ffe5e5; color: #d00; }
+.success { background: #e5ffe5; color: var(--green); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.member-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 5px solid var(--orange);
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.active { background: #d4edda; color: var(--green); }
+.expired { background: #f8d7da; color: #721c24; }
+
+.details p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.details span {
+  font-weight: bold;
+  color: #222;
+}
+
+.status-btn {
+  margin-top: 15px;
+  width: 100%;
+  background: none;
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.status-btn:hover {
+  background: var(--navy);
+  color: white;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .layout { flex-direction: column; }
+  .form-container { max-width: 100%; }
+}
